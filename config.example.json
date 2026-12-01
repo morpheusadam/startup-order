@@ -1,0 +1,9 @@
+{
+  "initialDelaySeconds": 5,
+  "apps": [
+    { "name": "Example: proxy client", "path": "C:\Program Files\MyProxy\proxy.exe", "process": "proxy", "waitSeconds": 2, "waitForPort": 8080 },
+    { "name": "Telegram", "path": "%APPDATA%\Telegram Desktop\Telegram.exe", "process": "Telegram", "waitSeconds": 4 },
+    { "name": "VS Code", "path": "C:\Program Files\Microsoft VS Code\Code.exe", "process": "Code", "waitSeconds": 4 },
+    { "name": "Chrome", "path": "C:\Program Files\Google\Chrome\Application\chrome.exe", "process": "chrome", "waitSeconds": 0 }
+  ]
+}
